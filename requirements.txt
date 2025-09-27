@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+transformers>=4.30
+sentence-transformers
+faiss-cpu
+langchain
+pdfplumber
+python-multipart
+aiofiles
+pydantic
+requests
+pytest
+tqdm
+torch
